@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ÉCLIPSE — MINUIT · Eau de Parfum</title>
+<meta name="theme-color" content="#0d0408">
+<meta name="description" content="Discover Minuit, a fictional unisex eau de parfum by ÉCLIPSE. Black cherry, Damask rose, amber and oud. Watch the original concept film.">
+<meta property="og:image" content="/eclipse.webp">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="moda.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<header>
+<button id="menu" aria-haspopup="dialog"><i></i><span data-cn="目录">Menu</span></button>
+<a href="#home" class="logo">ÉCLIPSE</a>
+<div class="tools"><button id="sound" aria-pressed="false" aria-label="Sound"><i><b></b><b></b><b></b><b></b><b></b></i><span>Sound off</span></button>
+<button id="lang" lang="zh">中文</button></div>
+</header>
+<main>
+<section id="home" aria-roledescription="carousel" aria-label="Minuit">
+<div class="scene">
+<img class="show" fetchpriority="high" src="eclipse.webp" alt="ÉCLIPSE Minuit">
+<img src="heart.webp" alt="Damask rose">
+<img src="edition.webp" alt="Minuit">
+</div>
+<div id="glow"></div>
+<div class="copy" aria-live="polite">
+<p class="label" data-cn="浓香水">Eau de Parfum</p>
+<h1>MINUIT</h1>
+<p class="motto" data-cn="欲望，亦有气息。">Desire has a scent.</p>
+<button class="watch"><i></i><span data-cn="观看影片">Watch the film</span><time>01:45</time></button>
+<a class="discover" href="#notes" hidden></a>
+</div>
+<div class="rail">
+<div class="meter"><span>01</span><div><i></i></div>03</div>
+<a href="#notes" class="scroll"><span data-cn="向下探索">Scroll to explore</span><i></i></a>
+<div class="arrows"><button aria-label="Previous" id="prev"><svg viewBox="0 0 26 14"><path d="M1 7H24M17 1l7 6-7 6"/></svg></button><button aria-label="Next" id="next"><svg viewBox="0 0 26 14"><path d="M1 7H24M17 1l7 6-7 6"/></svg></button></div>
+</div>
+</section>
+<section id="notes">
+<div class="images"><img loading="lazy" class="show" src="top.webp" alt=""><img loading="lazy" src="heart.webp" alt=""><img loading="lazy" src="base.webp" alt=""></div>
+<div class="writing">
+<p class="label" data-cn="香调">The fragrance</p>
+<h2 data-cn="午夜三重奏">The Notes</h2>
+<div id="notes-list">
+<button aria-expanded="true"><small data-cn="前调">Top</small><strong data-cn="黑樱桃">Black Cherry</strong><i></i></button>
+<p data-cn="佛手柑的清苦划开熟透的黑樱桃，粉红胡椒在舌尖般的甜意里留下一点辛辣。">Bitter bergamot cuts through ripe black cherry. Pink pepper leaves a prickle of heat.</p>
+<button aria-expanded="false"><small data-cn="中调">Heart</small><strong data-cn="大马士革玫瑰">Damask Rose</strong><i></i></button>
+<p hidden data-cn="大马士革玫瑰层层舒展，黑鸢尾带来丝绒般的粉感，藏红花透出一缕暖意。">Damask rose unfolds against the powdery softness of black iris, threaded with saffron.</p>
+<button aria-expanded="false"><small data-cn="后调">Base</small><strong data-cn="琥珀与乌木">Amber &amp; Oud</strong><i></i></button>
+<p hidden data-cn="琥珀包裹乌木的烟熏气息，檀香与白麝香在肌肤上留下绵长余温。">Amber softens the smoke of oud. Sandalwood and white musk linger close to the skin.</p>
+</div>
+</div>
+</section>
+<section id="flacon">
+<img loading="lazy" src="edition.webp" alt="ÉCLIPSE — Minuit">
+<div class="writing"><p class="label" data-cn="瓶身设计">The flacon</p>
+<h2 data-cn="凝住夜色">Midnight in Glass</h2>
+<p class="body" data-cn="深红玻璃在厚切瓶底渐渐透亮。黑曜石般的瓶盖下，一圈金线呼应瓶身上的日食印记。">Deep garnet glass fades to crystal at the base. A fine band of gold beneath the obsidian-black cap echoes the eclipse engraved on the bottle.</p>
+<button class="watch"><i></i><span data-cn="观看影片">Watch the film</span><time>01:45</time></button>
+</div>
+</section>
+</main>
+<footer><a href="#home" class="logo">ÉCLIPSE</a><small data-cn="虚构香水品牌 · 概念广告">Fictional fragrance · Concept film</small><a href="#home" data-cn="回到顶部 ↑">Back to top ↑</a></footer>
+<dialog id="navigation">
+<button class="close" aria-label="Close"></button>
+<nav><img src="mark.svg" alt=""><a href="#home">Minuit</a><a href="#notes" data-cn="香调">The Notes</a><a href="#flacon" data-cn="瓶身设计">The Flacon</a><button data-cn="观看影片">The Film</button></nav>
+</dialog>
+<dialog id="screen">
+<button class="close" aria-label="Close film"></button>
+<video src="minuit.mp4" controls playsinline preload="none" poster="eclipse.webp" aria-label="ÉCLIPSE — MINUIT"><track src="zh.vtt" kind="subtitles" srclang="zh" label="中文"></video>
+</dialog>
+<audio loop preload="none" src="score.m4a"></audio>
+</body>
+</html>
